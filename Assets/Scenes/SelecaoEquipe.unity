@@ -256,248 +256,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 13300144}
   m_CullTransparentMesh: 1
---- !u!1 &80231092
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 80231096}
-  - component: {fileID: 80231095}
-  - component: {fileID: 80231094}
-  - component: {fileID: 80231093}
-  m_Layer: 0
-  m_Name: AudioManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &80231093
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 80231092}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 92abda058215c26a4a827ea668c70363, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  bgmSource: {fileID: 80231095}
-  sfxSource: {fileID: 80231094}
---- !u!82 &80231094
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 80231092}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
---- !u!82 &80231095
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 80231092}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 033766cc31c97904bae4404b8a079544, type: 3}
-  m_PlayOnAwake: 1
-  m_Volume: 0.3
-  m_Pitch: 1
-  Loop: 1
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
---- !u!4 &80231096
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 80231092}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 0, z: -0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &127674719
 GameObject:
   m_ObjectHideFlags: 0
@@ -511,6 +269,7 @@ GameObject:
   - component: {fileID: 127674722}
   - component: {fileID: 127674721}
   - component: {fileID: 127674724}
+  - component: {fileID: 127674725}
   m_Layer: 5
   m_Name: batedor
   m_TagString: Untagged
@@ -594,13 +353,13 @@ MonoBehaviour:
           m_StringArgument: batedor
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 80231093}
-        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: TocarSomNoBotao
-        m_Mode: 2
+      - m_Target: {fileID: 127674725}
+        m_TargetAssemblyTypeName: SomDoBotao, Assembly-CSharp
+        m_MethodName: Tocar
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -657,6 +416,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotaoPersonagem
   dados: {fileID: 11400000, guid: 237569fd4bb317d4bbdc3b50fcc3de41, type: 2}
+--- !u!114 &127674725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127674719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613ae24f584a77132afe67ac7a5ea4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomDoBotao
+  somDeClique: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
 --- !u!1 &189524270
 GameObject:
   m_ObjectHideFlags: 0
@@ -670,6 +442,7 @@ GameObject:
   - component: {fileID: 189524273}
   - component: {fileID: 189524272}
   - component: {fileID: 189524275}
+  - component: {fileID: 189524276}
   m_Layer: 5
   m_Name: guerreiro
   m_TagString: Untagged
@@ -753,13 +526,13 @@ MonoBehaviour:
           m_StringArgument: Guerreiro
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 80231093}
-        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: TocarSomNoBotao
-        m_Mode: 2
+      - m_Target: {fileID: 127674725}
+        m_TargetAssemblyTypeName: SomDoBotao, Assembly-CSharp
+        m_MethodName: Tocar
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -816,6 +589,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotaoPersonagem
   dados: {fileID: 11400000, guid: 89adcd2dd4c4dae40bcd64f9a2e93825, type: 2}
+--- !u!114 &189524276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189524270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613ae24f584a77132afe67ac7a5ea4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomDoBotao
+  somDeClique: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
 --- !u!1 &203844586
 GameObject:
   m_ObjectHideFlags: 0
@@ -1092,6 +878,7 @@ GameObject:
   - component: {fileID: 544331121}
   - component: {fileID: 544331120}
   - component: {fileID: 544331119}
+  - component: {fileID: 544331123}
   m_Layer: 5
   m_Name: iniciar
   m_TagString: Untagged
@@ -1155,13 +942,13 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 80231093}
-        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: TocarSomNoBotao
-        m_Mode: 2
+      - m_Target: {fileID: 544331123}
+        m_TargetAssemblyTypeName: SomDoBotao, Assembly-CSharp
+        m_MethodName: Tocar
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: e0a79aa30a7cd8b408a55a94a5436bfb, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -1225,6 +1012,19 @@ RectTransform:
   m_AnchoredPosition: {x: 223, y: -122}
   m_SizeDelta: {x: 190, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &544331123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 544331118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613ae24f584a77132afe67ac7a5ea4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomDoBotao
+  somDeClique: {fileID: 8300000, guid: 39689ef5b2606a34383a52ff9d33970c, type: 3}
 --- !u!1 &672417519
 GameObject:
   m_ObjectHideFlags: 0
@@ -2185,6 +1985,7 @@ GameObject:
   - component: {fileID: 1719330346}
   - component: {fileID: 1719330345}
   - component: {fileID: 1719330348}
+  - component: {fileID: 1719330349}
   m_Layer: 5
   m_Name: xama
   m_TagString: Untagged
@@ -2268,13 +2069,13 @@ MonoBehaviour:
           m_StringArgument: "xam\xE3"
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 80231093}
-        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: TocarSomNoBotao
-        m_Mode: 2
+      - m_Target: {fileID: 127674725}
+        m_TargetAssemblyTypeName: SomDoBotao, Assembly-CSharp
+        m_MethodName: Tocar
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2331,6 +2132,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotaoPersonagem
   dados: {fileID: 11400000, guid: faf0728c69a46524caee8589d3cee54f, type: 2}
+--- !u!114 &1719330349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1719330343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613ae24f584a77132afe67ac7a5ea4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomDoBotao
+  somDeClique: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
 --- !u!1 &1793916769
 GameObject:
   m_ObjectHideFlags: 0
@@ -2534,6 +2348,7 @@ GameObject:
   - component: {fileID: 1884763064}
   - component: {fileID: 1884763063}
   - component: {fileID: 1884763066}
+  - component: {fileID: 1884763067}
   m_Layer: 5
   m_Name: "campe\xE3o"
   m_TagString: Untagged
@@ -2617,13 +2432,13 @@ MonoBehaviour:
           m_StringArgument: arqueiro
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 80231093}
-        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: TocarSomNoBotao
-        m_Mode: 2
+      - m_Target: {fileID: 127674725}
+        m_TargetAssemblyTypeName: SomDoBotao, Assembly-CSharp
+        m_MethodName: Tocar
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2680,6 +2495,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotaoPersonagem
   dados: {fileID: 11400000, guid: 9903ec42b1922644f91b975c9bd71295, type: 2}
+--- !u!114 &1884763067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884763061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613ae24f584a77132afe67ac7a5ea4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomDoBotao
+  somDeClique: {fileID: 8300000, guid: 326bdd055ff7db14a9053f8d214f4111, type: 3}
 --- !u!1 &2022744551
 GameObject:
   m_ObjectHideFlags: 0
@@ -2875,4 +2703,3 @@ SceneRoots:
   - {fileID: 1839288551}
   - {fileID: 2061846062}
   - {fileID: 1556237772}
-  - {fileID: 80231096}
