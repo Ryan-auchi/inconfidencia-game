@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: "Campe\xE3o"
   m_EditorClassIdentifier: Assembly-CSharp::PersonagemData
   nomePersonagem: "Campe\xE3o"
+  historia: "S\xEDmbolo vivo da resist\xEAncia, seu nome j\xE1 \xE9 sussurrado nas vilas
+    como lenda. Cada investida carrega a raiva de um povo inteiro, capaz de derrubar
+    o inimigo num \xFAnico golpe avassalador."
   danoBase: 20
   portrait: {fileID: 0}
   habilidade: 1

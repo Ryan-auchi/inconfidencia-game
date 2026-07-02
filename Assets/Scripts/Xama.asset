@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: Xama
   m_EditorClassIdentifier: Assembly-CSharp::PersonagemData
   nomePersonagem: Xama
+  historia: "Curandeira das montanhas, conhece as ervas e os segredos da terra. N\xE3o
+    empunha espada, mas enfraquece os inimigos e exp\xF5e suas brechas, deixando-os
+    vulner\xE1veis aos golpes dos companheiros."
   danoBase: 20
   portrait: {fileID: 0}
   habilidade: 2

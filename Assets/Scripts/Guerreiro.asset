@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: Guerreiro
   m_EditorClassIdentifier: Assembly-CSharp::PersonagemData
   nomePersonagem: guerreiro
+  historia: "Antigo soldado das tropas da coroa que desertou ao ver a opress\xE3o
+    sobre o povo de Minas. Trocou a farda pela causa da liberdade e luta na linha de
+    frente, confiando na for\xE7a bruta do golpe direto."
   danoBase: 20
   portrait: {fileID: 0}
   habilidade: 0

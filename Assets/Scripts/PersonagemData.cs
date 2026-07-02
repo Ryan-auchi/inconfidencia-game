@@ -12,6 +12,7 @@ public enum TipoHabilidade
 public class PersonagemData : ScriptableObject
 {
     public string nomePersonagem;
+    [TextArea] public string historia;
     public float danoBase = 20f;
     public Sprite portrait;
     public TipoHabilidade habilidade;

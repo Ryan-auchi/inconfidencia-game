@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: Batedor
   m_EditorClassIdentifier: Assembly-CSharp::PersonagemData
   nomePersonagem: Batedor
+  historia: "Olheiro silencioso que se move pelas sombras das estradas e minas. Domina
+    venenos e emboscadas, minando a resist\xEAncia do inimigo aos poucos, antes que
+    ele perceba o perigo."
   danoBase: 20
   portrait: {fileID: 0}
   habilidade: 3
