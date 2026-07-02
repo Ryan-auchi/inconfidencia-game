@@ -13,11 +13,11 @@ EditorBuildSettings:
     guid: 66160b7350fa41c42b6ee7db259f315c
   - enabled: 1
     path: Assets/Scenes/CombateTemplate.unity
-    guid: f7dafbb54b661e54f979f7369fdd800f
+    guid: 28ed7cad10be7224399da8aba1f273ff
   - enabled: 1
     path: Assets/Scenes/SelecaoEquipe.unity
     guid: 0742a0095bad0e74eaf7f5315f3466c6
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/fase1.unity
     guid: 5dda749257ff0424a8db1798a798131e
   - enabled: 1

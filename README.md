@@ -4,6 +4,9 @@ Jogo de estratégia por turnos ambientado no Brasil Imperial, onde o jogador lid
 
 ---
 
+## Confira o GDD
+[Game Design Document](Docs/GDD_JOGO_3D.pdf)
+
 ## Como Rodar o Projeto
 
 ### Requisitos
